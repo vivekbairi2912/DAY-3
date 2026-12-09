@@ -20,3 +20,4 @@ Understand how a basic HTML document is structured and how headings and text are
 ## Author
 
 **Vivek Bairi** · [GitHub](https://github.com/vivekbairi2912)
+ · [LinkedIn](https://www.linkedin.com/in/bairi-vivek-342944374)
